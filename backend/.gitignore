@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.pyc
+instance/
+venv/
+.env.local
+.DS_Store
+.idea/
+.vscode/
+*.log
+coverage/
+*.sqlite3
+lambda-deployment.zip
+lambda-package/

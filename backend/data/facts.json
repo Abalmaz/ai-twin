@@ -1,0 +1,23 @@
+{
+  "full_name": "Yana Abalmaz",
+  "name": "Yana",
+  "current_role": "Software Developer",
+  "location": "Cantley, Quebec, Canada(Greate Capital Area)",
+  "email": "yana.abalmaz.1803@gmail.com",
+  "linkedin": "linkedin.com/in/yana-abalmaz",
+  "specialties": [
+    "Software Development",
+    "Web Development",
+    "Python Developer",
+    "AI Engineering"
+  ],
+  "years_experience": 7,
+  "education": [
+    {
+      "degree": "Master Degree",
+      "madjor": "Computer Systems and Networks",
+      "institution": "Zaporizhzhia National Technical University",
+      "year": "2011"
+    }
+  ]
+}
